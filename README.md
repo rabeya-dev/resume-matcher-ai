@@ -26,4 +26,8 @@ Deterministic repository bootstrap and synthetic dataset generator for Week 1.
 - **Job Postings:** 60 (`data/synthetic/jobs.jsonl`)
 - **Application Outcomes:** 1,200 (`data/synthetic/outcomes.jsonl`)
 
+feat/w1-repo-bootstrap
 ## Week 1 Bootstrap 
+echo.>> README.md
+echo ## Week 1 Bootstrap >> README.md
+ main
