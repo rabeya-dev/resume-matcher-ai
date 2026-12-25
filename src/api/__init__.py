@@ -1,0 +1,1 @@
+"""FastAPI service package for resume-matcher-ai."""
