@@ -1,0 +1,22 @@
+{
+    "weights": {
+        "mandatory_skill": 0.55,
+        "preferred_skill": 0.20,
+        "text_similarity": 0.15,
+        "experience_alignment": 0.10
+    },
+    "guardrail": {
+        "min_mandatory_coverage": 0.50,
+        "max_score_when_below_threshold": 55.0
+    },
+    "experience_scores": {
+        "exact_match": 1.0,
+        "adjacent_match": 0.7,
+        "junior_to_mid_gap": 0.5,
+        "mismatch": 0.2
+    },
+    "tfidf": {
+        "ngram_range": [1, 2],
+        "sublinear_tf": true
+    }
+}
