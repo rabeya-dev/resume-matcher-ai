@@ -45,5 +45,5 @@ echo ## Week 1 Bootstrap >> README.md
 | Monthly Cost (100k views) | Tiered + cache | **$595.00 -> $56.35/mo** | Lazy LLM + SHA-256 cache (45% hit) |
 
 ## Demo Walkthrough (3–5 Min)
-- Video link: `<paste Unlisted YouTube / Loom / Drive URL here>`
+- Video link:[ `<paste Unlisted YouTube / Loom / Drive URL here>`](https://drive.google.com/file/d/1rB9d5C9slzvs_z5du5-My47Mn7USQBca/view?usp=sharing)
 - Covers: `pytest -v` gates, FastAPI `/docs` strong vs. low match, and live prompt-injection + CNIC PII redaction.
